@@ -18,11 +18,17 @@
     "pi-extension",
     "pi",
     "prompt-template",
-    "templates"
+    "templates",
+    "ai",
+    "developer-tools"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "files": [
     "src/**/*.ts",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "pi": {
@@ -33,6 +39,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "npm run build && node --test dist/tests/*.test.js",
+    "pack:check": "npm pack --dry-run",
     "prepack": "npm test"
   },
   "devDependencies": {
